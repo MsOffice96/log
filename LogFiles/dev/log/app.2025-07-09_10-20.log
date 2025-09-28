@@ -1,0 +1,45 @@
+2025-07-09 10:20:02.891 [http-nio-8081-exec-6] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-09 10:20:02.891 [http-nio-8081-exec-6] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-09 10:20:02.891 [http-nio-8081-exec-6] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-07-09 10:20:02.977 [http-nio-8081-exec-6] INFO  o.e.log.config.aop.LoggingAspect - 
+fullSignature: public org.springframework.http.ResponseEntity org.example.log.controller.ApiController.getMapping()
+className: org.example.log.controller.ApiController
+className: ApiController
+methodName: getMapping
+
+2025-07-09 10:20:02.977 [http-nio-8081-exec-6] INFO  o.e.log.controller.ApiController - 
+LoggerFactory
+fullSignature: public org.springframework.http.ResponseEntity org.example.log.controller.ApiController.getMapping()
+className: org.example.log.controller.ApiController
+className: ApiController
+methodName: getMapping
+
+2025-07-09 10:20:02.977 [http-nio-8081-exec-6] INFO  o.e.log.controller.ApiController - 
+Method
+ApiController getMapping 
+2025-07-09 10:20:02.977 [http-nio-8081-exec-6] INFO  o.e.log.config.aop.LoggingAspect - 
+fullSignature: public void org.example.log.service.ApiService.getServiceMapping()
+className: org.example.log.service.ApiService
+className: ApiService
+methodName: getServiceMapping
+
+2025-07-09 10:20:02.977 [http-nio-8081-exec-6] INFO  org.example.log.service.ApiService - 
+LoggerFactory
+fullSignature: public void org.example.log.service.ApiService.getServiceMapping()
+className: org.example.log.service.ApiService
+className: ApiService
+methodName: getServiceMapping
+
+2025-07-09 10:20:02.987 [http-nio-8081-exec-6] INFO  o.e.log.config.aop.LoggingAspect - 
+fullSignature: public void org.example.log.repository.ApiRepository.getRepoMapping()
+className: org.example.log.repository.ApiRepository
+className: ApiRepository
+methodName: getRepoMapping
+
+2025-07-09 10:20:02.988 [http-nio-8081-exec-6] INFO  o.e.log.repository.ApiRepository - 
+LoggerFactory
+fullSignature: public void org.example.log.repository.ApiRepository.getRepoMapping()
+className: org.example.log.repository.ApiRepository
+className: ApiRepository
+methodName: getRepoMapping
+

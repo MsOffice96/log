@@ -1,0 +1,36 @@
+2025-07-09 10:35:10.724 [http-nio-8081-exec-5] INFO  o.e.log.controller.ApiController - 
+LoggerFactory
+fullSignature: public org.springframework.http.ResponseEntity org.example.log.controller.ApiController.getMapping()
+className: org.example.log.controller.ApiController
+className: ApiController
+methodName: getMapping
+
+2025-07-09 10:35:10.726 [http-nio-8081-exec-5] INFO  o.e.log.controller.ApiController - 
+Method
+ApiController getMapping
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2025-07-09 10:35:23.603 [http-nio-8081-exec-7] INFO  o.e.log.controller.ApiController - 
+LoggerFactory
+fullSignature: public org.springframework.http.ResponseEntity org.example.log.controller.ApiController.getMapping()
+className: org.example.log.controller.ApiController
+className: ApiController
+methodName: getMapping
+
+2025-07-09 10:35:23.604 [http-nio-8081-exec-7] INFO  o.e.log.controller.ApiController - 
+Method
+ApiController getMapping 
