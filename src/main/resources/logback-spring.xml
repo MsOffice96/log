@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration>
+    <!-- active profile (get property)-->
+    <springProfile name="local">
+        <property resource="logback-local.properties"/>
+    </springProfile>
+    <springProfile name="dev">
+        <property resource="logback-dev.properties"/>
+    </springProfile>
+
+    <!--로그 패턴-->
+    <property name="LOG_PATTERN" value="%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"/>
+    <!-- 로그 파일 저장 경로 -->
+    <property name="LOG_PATH" value="${log.detail.path}"/>
+    <property name="LOG_PATH_CONTROLLER" value="${log.detail.path.controller}"/>
+
+    <!-- 콘솔 출력 Appender -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 파일 저장 Appender -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+        </encoder>
+        <!-- 현재 로그를 쓰고 있는 파일 -->
+        <file>
+            ${LOG_PATH}/app.log
+        </file>
+        <!-- rollingPolicy -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH}/app.%d{yyyy-MM-dd_HH-mm}.log</fileNamePattern>
+<!--            <maxHistory>30</maxHistory>-->
+        </rollingPolicy>
+    </appender>
+
+
+    <!-- 파일 저장 Appender -->
+    <appender name="FILE-CONTROLLER" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+        </encoder>
+        <!-- 현재 로그를 쓰고 있는 파일 -->
+        <file>
+            ${LOG_PATH_CONTROLLER}/controller.log
+        </file>
+        <!-- rollingPolicy -->
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_PATH_CONTROLLER}/controller.%d{yyyy-MM-dd_HH-mm}.log</fileNamePattern>
+            <!--            <maxHistory>30</maxHistory>-->
+        </rollingPolicy>
+    </appender>
+
+    <!-- package example -->
+    <logger name="org.example.log.controller" level="INFO" additivity="true">
+        <appender-ref ref="FILE-CONTROLLER"/>
+    </logger>
+
+    <!-- ERROR > WARN > INFO > DEBUG > TRACE -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+
+
+<!--    <logger name="org.example.log.service">-->
+
+<!--    </logger>-->
+
+<!--    <logger name="org.example.log.repository">-->
+
+<!--    </logger>-->
+</configuration>
